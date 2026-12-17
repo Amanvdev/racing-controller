@@ -84,13 +84,7 @@ main > section { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
 }
 .hero h1 { font-size: clamp(40px, 6vw, 68px); margin-bottom: 20px; }
 .cta { display: flex; gap: 14px; margin: 28px 0 18px; flex-wrap: wrap; }
-.phone {
-  border-radius: 34px;
-  padding: 12px;
-  background: linear-gradient(160deg, #2b343c, #0e1317);
-  box-shadow: 0 0 0 1px #3a444d inset, 0 40px 80px rgba(0, 0, 0, 0.6), 0 0 60px rgba(79, 195, 247, 0.12);
-}
-.phone img { border-radius: 24px; background: #000; }
+.phone img { background: #000; }
 
 /* Steps */
 .steps { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
