@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Racing Controller: use your phone as a steering wheel for PC games</title>
+<meta name="description" content="Tilt your Android phone to steer, touch the pedals, and drive PC racing games over your home Wi-Fi. Free receiver for Windows 10 and 11 makes a virtual Xbox controller.">
+<meta name="theme-color" content="#07090c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%234fc3f7' stroke-width='8'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%234fc3f7'/%3E%3Cpath d='M8 36h18M38 36h18M32 38v20' stroke='%234fc3f7' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<!-- Before publishing, replace Amanvdev/racing-controller (links) and "Racing Controller" (name). -->
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Racing Controller</a>
+  <nav aria-label="Site">
+    <a href="#how">How it works</a>
+    <a href="#controls">Controls</a>
+    <a href="#safety">Safety</a>
+    <a href="https://github.com/Amanvdev/racing-controller">Source</a>
+  </nav>
+  <a class="btn small" href="#download">Download</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Free and open source</p>
+      <h1>Your phone,<br>your steering wheel.</h1>
+      <p class="lead">Tilt to steer. Slide the pedals. Drive any PC game that takes an Xbox controller, over your own Wi-Fi.</p>
+      <div class="cta">
+        <a class="btn" href="#download">Download</a>
+        <a class="btn ghost" href="#how">How it works</a>
+      </div>
+      <p class="fine">Android phone with a gyroscope, and a Windows 10 or 11 PC.</p>
+    </div>
+    <div class="phone" aria-label="The app on a phone, held sideways">
+      <img src="img/screen.webp" width="1600" height="720" alt="The drive screen: tachometer and speed panel at the top, gear buttons and handbrake on the left, brake and accelerator pedals on the right, steering wheel at the bottom.">
+    </div>
+  </section>
+
+  <section id="how" class="block">
+    <h2>Four steps, no cables.</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Install on the PC</h3><p>Unzip the receiver and install the free ViGEmBus driver once. It creates the virtual gamepad.</p></li>
+      <li><span class="n">2</span><h3>Install the app</h3><p>Copy the APK to your phone and install it by hand.</p></li>
+      <li><span class="n">3</span><h3>Enter the code</h3><p>The PC window shows an address, a port and a 4-digit code. Type them into the app and tap Connect.</p></li>
+      <li><span class="n">4</span><h3>Drive</h3><p>Hold the phone level in landscape, tap Calibrate, and start your game.</p></li>
+    </ol>
+    <p class="note">Both devices must be on the same home network.</p>
+  </section>
+
+  <section id="controls" class="block">
+    <h2>Everything a wheel needs.</h2>
+    <div class="cards">
+      <article class="card wide">
+        <div class="card-text">
+          <h3>Gyro steering</h3>
+          <p>Tilt the phone like a wheel. Set the turning angle, dead zone, response curve and smoothing, then zero it with one tap. The wheel on screen turns with you.</p>
+        </div>
+        <img src="img/wheel.webp" width="540" height="180" loading="lazy" alt="A leather steering wheel that turns as the phone tilts.">
+      </article>
+      <article class="card">
+        <img src="img/pedals.webp" width="420" height="625" loading="lazy" alt="Brake and accelerator pedals with LED meters.">
+        <h3>Analog pedals</h3>
+        <p>The higher your finger, the more throttle or brake. The tread pad at the top is full power. Set the feel for each pedal.</p>
+      </article>
+      <article class="card">
+        <img src="img/buttons.webp" width="525" height="445" loading="lazy" alt="Gear up, gear down and handbrake buttons.">
+        <h3>Gears and handbrake</h3>
+        <p>Big buttons that light up when pressed. Gear up and down, plus a handbrake.</p>
+      </article>
+      <article class="card wide">
+        <div class="card-text">
+          <h3>Live connection</h3>
+          <p>The top bar shows whether the PC is connected and the round-trip delay in milliseconds, so you know the link is good.</p>
+          <p class="fine">The gauges are for looks. They are simulated from your pedals, because the game does not send its own speed or rpm.</p>
+        </div>
+        <img src="img/gauges.webp" width="650" height="275" loading="lazy" alt="Tachometer and speed panel.">
+      </article>
+    </div>
+  </section>
+
+  <section class="block receiver">
+    <div>
+      <h2>A receiver you can read at a glance.</h2>
+      <p class="lead">The Windows window shows what to type on the phone and what the phone is sending, live: steering, brake, accelerator and the buttons. It is also your test tool before you start a game.</p>
+      <ul class="ticks">
+        <li>Address, port and code in large type</li>
+        <li>Green when the phone is sending, with packets per second</li>
+        <li>Warns you about a wrong code</li>
+      </ul>
+    </div>
+    <img src="img/receiver.webp" width="576" height="559" loading="lazy" alt="The receiver window with the connection details and live input bars.">
+  </section>
+
+  <section id="download" class="block">
+    <h2>Two downloads.</h2>
+    <p class="lead">Install on the PC first, then the phone.</p>
+    <div class="dl">
+      <article class="dl-card">
+        <h3>Windows receiver</h3>
+        <p class="meta">Windows 10 and 11, 64-bit &middot; 63 MB zip</p>
+        <a class="btn" href="https://github.com/Amanvdev/racing-controller/releases/latest/download/RacingReceiver-win-x64.zip">Download receiver</a>
+        <ul>
+          <li>Needs the free <a href="https://github.com/nefarius/ViGEmBus/releases">ViGEmBus driver</a>. Install it once.</li>
+          <li>Not code-signed, so Windows says &ldquo;unknown publisher&rdquo;: choose More info, then Run anyway.</li>
+          <li>If Windows Firewall asks, allow it on Private networks.</li>
+        </ul>
+      </article>
+      <article class="dl-card">
+        <h3>Android app</h3>
+        <p class="meta">Android phone with a gyroscope &middot; 50 MB APK</p>
+        <a class="btn" href="https://github.com/Amanvdev/racing-controller/releases/latest/download/RacingController.apk">Download APK</a>
+        <ul>
+          <li>Open the file on your phone and allow installs from this source when asked.</li>
+          <li>It is not on an app store, so updates are manual.</li>
+          <li>No iPhone version yet.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note"><a href="https://github.com/Amanvdev/racing-controller/releases">All releases</a> and
+      <a href="https://github.com/Amanvdev/racing-controller/releases/latest/download/SHA256SUMS.txt">checksums</a> to verify your download.</p>
+  </section>
+
+  <section id="safety" class="block">
+    <h2>For your home network only.</h2>
+    <p class="lead">Use it on Wi-Fi you trust. Never on public, hotel, school or office networks.</p>
+    <div class="facts">
+      <div><h3>A 4-digit code</h3><p>The receiver ignores any packet without the code. It is short on purpose, for a home network. It does not stop a determined person on the same network.</p></div>
+      <div><h3>Local addresses only</h3><p>The receiver only accepts packets from private network addresses. Do not forward its port on your router.</p></div>
+      <div><h3>It only moves a gamepad</h3><p>The phone sends steering, pedals and button presses. It cannot run commands or open files on your PC.</p></div>
+      <div><h3>It lets go if the link drops</h3><p>If the phone stops sending, the virtual pad returns to neutral within a quarter of a second.</p></div>
+    </div>
+  </section>
+
+  <section class="block cta-end">
+    <h2>Ready to drive?</h2>
+    <a class="btn" href="#download">Download</a>
+  </section>
+</main>
+
+<footer>
+  <span>Free and open source.</span>
+  <a href="https://github.com/Amanvdev/racing-controller">Source on GitHub</a>
+  <span>Xbox is a trademark of Microsoft. This project is not affiliated with Microsoft or Nefarius.</span>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{9EA819F1-D245-45E3-BFBD-1DAECD985543}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RacingReceiver", "src\RacingReceiver\RacingReceiver.csproj", "{A674C9B1-C9F8-4451-8E70-E48FC57ECFE9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{DA4E4EE0-168B-437A-8854-4D7A951DE011}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RacingReceiver.Tests", "tests\RacingReceiver.Tests\RacingReceiver.Tests.csproj", "{AE38CFBE-202F-489B-9F3C-371EF6BDFC13}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A674C9B1-C9F8-4451-8E70-E48FC57ECFE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A674C9B1-C9F8-4451-8E70-E48FC57ECFE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A674C9B1-C9F8-4451-8E70-E48FC57ECFE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A674C9B1-C9F8-4451-8E70-E48FC57ECFE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE38CFBE-202F-489B-9F3C-371EF6BDFC13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE38CFBE-202F-489B-9F3C-371EF6BDFC13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE38CFBE-202F-489B-9F3C-371EF6BDFC13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE38CFBE-202F-489B-9F3C-371EF6BDFC13}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A674C9B1-C9F8-4451-8E70-E48FC57ECFE9} = {9EA819F1-D245-45E3-BFBD-1DAECD985543}
+		{AE38CFBE-202F-489B-9F3C-371EF6BDFC13} = {DA4E4EE0-168B-437A-8854-4D7A951DE011}
+	EndGlobalSection
+EndGlobal
